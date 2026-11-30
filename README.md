@@ -13,5 +13,6 @@ Here is what I've made:
   * VIVIT-r the telegram monitoring bot: [here](https://github.com/tyt4real/VIVIT-R)
   * nagae the webmail client: [here](https://github.com/tyt4real/nagae)
   * and some smaller shit not really worth mentioning
+Check out my hosted git repo for more useless shit [here](https://forgejo.lain.rocks/tyt4/)
 
 If you wanna talk then hit me up on XMPP: tyt4real@lain.rocks, on my IRC @ irc.lain.rocks or by email: tyt4real@protonmail.com
